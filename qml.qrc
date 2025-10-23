@@ -1,0 +1,24 @@
+<RCC>
+    <qresource prefix="/">
+        <file>MainWindow.qml</file>
+        <file>fonts/fa-solid-900.ttf</file>
+        <file>imgs/window_mini.png</file>
+        <file>imgs/window_close.png</file>
+        <file>imgs/window_max.png</file>
+        <file>imgs/window_min.png</file>
+        <file>leftPage/LeftPage.qml</file>
+        <file>rightPage/RightPage.qml</file>
+        <file>playBar/PlayBar.qml</file>
+        <file>commonUI/PlayerWindow.qml</file>
+        <file>rightPage/WindowScaleRow.qml</file>
+        <file>imgs/user.png</file>
+        <file>imgs/loaddown.png</file>
+        <file>imgs/email.png</file>
+        <file>imgs/icon_config.png</file>
+        <file>rightPage/UserConfigRow.qml</file>
+        <file>rightPage/SearchRow.qml</file>
+        <file>imgs/back.png</file>
+        <file>imgs/mkf.png</file>
+        <file>imgs/search.png</file>
+    </qresource>
+</RCC>

@@ -1,0 +1,146 @@
+import QtQuick 2.15
+import QtGraphicalEffects 1.15
+
+Item{
+    Row{
+        spacing: 15
+        anchors.verticalCenter: parent.verticalCenter
+        Rectangle{
+            id:userRect
+            height: 30
+            width: height
+            radius: height/2
+            anchors.verticalCenter: parent.verticalCenter
+            color: "#2d2d37"
+            Image{
+                scale: 0.8
+                mipmap: true
+                anchors.fill: parent
+                source: "../imgs/user.png"
+            }
+        }
+        Text{
+            id:userNameText
+            text: "未登录"
+            font.family: "microsoft yahei"
+            font.pointSize: 9
+            anchors.verticalCenter: userRect.verticalCenter
+            width: 60
+            height: contentHeight
+            color: "#777777"
+            MouseArea{
+                anchors.fill: parent
+                hoverEnabled: true
+                onEntered: {
+                    userNameText.color="white"
+                }
+                onExited: {
+                    userNameText.color="#777777"
+                }
+            }
+        }
+        Item{
+            id:vipLogoItem
+            anchors.verticalCenter: userNameText.verticalCenter
+            height: userNameText.height
+            width: 60
+            Rectangle{
+                width: parent.width
+                height: 12
+                color: "#808080"
+                anchors.left: parent.left
+                anchors.verticalCenter: parent.verticalCenter
+                radius: height/2
+                Rectangle{
+                    id:vipRect
+                    anchors.left: parent.left
+                    anchors.verticalCenter: parent.verticalCenter
+                    color: "white"
+                    border.width: 1
+                    border.color: "gray"
+                    height: parent.height*1.5
+                    width: height
+                    radius: height/2
+                }
+                Text{
+                    anchors.left: parent.left
+                    anchors.verticalCenter: parent.verticalCenter
+                    anchors.leftMargin: vipRect.width
+                    text: "VIP开通"
+                    color: "white"
+                    font.family: "microsoft yahei"
+                    font.pointSize: 6
+                }
+            }
+        }
+        Image{
+            id:userMenuImg
+            source: "../imgs/loaddown.png"
+            anchors.verticalCenter: parent.verticalCenter
+            width: 20
+            height: width
+            layer.enabled: false
+            layer.effect: ColorOverlay{
+                color: "white"
+                source: userMenuImg
+            }
+            MouseArea{
+                anchors.fill: parent
+                hoverEnabled: true
+                onEntered: userMenuImg.layer.enabled=true
+                onExited: userMenuImg.layer.enabled=false
+                onClicked: {
+
+                }
+            }
+        }
+        Image{
+            id:emailImg
+            source: "../imgs/email.png"
+            anchors.verticalCenter: parent.verticalCenter
+            width: 30
+            height: width
+            layer.enabled: false
+            layer.effect: ColorOverlay{
+                color: "white"
+                source: emailImg
+            }
+            MouseArea{
+                anchors.fill: parent
+                hoverEnabled: true
+                onEntered: emailImg.layer.enabled=true
+                onExited: emailImg.layer.enabled=false
+                onClicked: {
+
+                }
+            }
+        }
+        Image{
+            id:configImg
+            source: "../imgs/icon_config.png"
+            anchors.verticalCenter: parent.verticalCenter
+            width: 30
+            height: width
+            layer.enabled: false
+            layer.effect: ColorOverlay{
+                color: "white"
+                source: configImg
+            }
+            MouseArea{
+                anchors.fill: parent
+                hoverEnabled: true
+                onEntered: configImg.layer.enabled=true
+                onExited: configImg.layer.enabled=false
+                onClicked: {
+
+                }
+            }
+        }
+        Rectangle{
+            anchors.verticalCenter: parent.verticalCenter
+            width: 1
+            height: parent.height*0.8
+            color: "#777777"
+        }
+    }
+}
