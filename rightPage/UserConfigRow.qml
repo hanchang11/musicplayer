@@ -18,6 +18,16 @@ Item{
                 anchors.fill: parent
                 source: "../imgs/user.png"
             }
+            MouseArea{
+                anchors.fill: parent
+                hoverEnabled: true
+                onEntered: {
+                    cursorShape=Qt.PointingHandCursor
+                }
+                onExited: {
+                    cursorShape=Qt.ArrowCursor
+                }
+            }
         }
         Text{
             id:userNameText
@@ -33,9 +43,11 @@ Item{
                 hoverEnabled: true
                 onEntered: {
                     userNameText.color="white"
+                    cursorShape=Qt.PointingHandCursor
                 }
                 onExited: {
                     userNameText.color="#777777"
+                    cursorShape=Qt.ArrowCursor
                 }
             }
         }
@@ -87,8 +99,14 @@ Item{
             MouseArea{
                 anchors.fill: parent
                 hoverEnabled: true
-                onEntered: userMenuImg.layer.enabled=true
-                onExited: userMenuImg.layer.enabled=false
+                onEntered: {
+                    userMenuImg.layer.enabled=true
+                    cursorShape=Qt.PointingHandCursor
+                }
+                onExited: {
+                    userMenuImg.layer.enabled=false
+                    cursorShape=Qt.ArrowCursor
+                }
                 onClicked: {
 
                 }
@@ -98,7 +116,7 @@ Item{
             id:emailImg
             source: "../imgs/email.png"
             anchors.verticalCenter: parent.verticalCenter
-            width: 30
+            width: 28
             height: width
             layer.enabled: false
             layer.effect: ColorOverlay{
@@ -108,8 +126,14 @@ Item{
             MouseArea{
                 anchors.fill: parent
                 hoverEnabled: true
-                onEntered: emailImg.layer.enabled=true
-                onExited: emailImg.layer.enabled=false
+                onEntered: {
+                    emailImg.layer.enabled=true
+                    cursorShape=Qt.PointingHandCursor
+                }
+                onExited: {
+                    emailImg.layer.enabled=false
+                    cursorShape=Qt.ArrowCursor
+                }
                 onClicked: {
 
                 }
@@ -119,7 +143,7 @@ Item{
             id:configImg
             source: "../imgs/icon_config.png"
             anchors.verticalCenter: parent.verticalCenter
-            width: 30
+            width: 28
             height: width
             layer.enabled: false
             layer.effect: ColorOverlay{
@@ -129,8 +153,14 @@ Item{
             MouseArea{
                 anchors.fill: parent
                 hoverEnabled: true
-                onEntered: configImg.layer.enabled=true
-                onExited: configImg.layer.enabled=false
+                onEntered: {
+                    configImg.layer.enabled=true
+                    cursorShape=Qt.PointingHandCursor
+                }
+                onExited: {
+                    configImg.layer.enabled=false
+                    cursorShape=Qt.ArrowCursor
+                }
                 onClicked: {
 
                 }

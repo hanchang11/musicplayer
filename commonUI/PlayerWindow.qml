@@ -1,5 +1,7 @@
 import QtQuick 2.15
 import QtQuick.Window 2.15
+import Basic 1.0
+import "../basic"
 
 Window {
     id:window
@@ -18,6 +20,9 @@ Window {
             var delta=Qt.point(mouse.x-clickPos.x,mouse.y-clickPos.y)
             window.x += delta.x
             window.y += delta.y
+        }
+        onClicked: {
+            Basic.bgClicked()
         }
     }
 }

@@ -5,6 +5,11 @@ import QtGraphicalEffects 1.15
 Rectangle{
     id:rightRect
     color: "#13131a"
+
+    function clearSearchFocus(){
+        searchRow.clearSearchBoxFocus()
+    }
+
     SearchRow{
         id:searchRow
         anchors.left: parent.left

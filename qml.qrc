@@ -20,5 +20,12 @@
         <file>imgs/back.png</file>
         <file>imgs/mkf.png</file>
         <file>imgs/search.png</file>
+        <file>commonUI/MpSearchBox.qml</file>
+        <file>imgs/delete.png</file>
+        <file>rightPage/SearchBoxPopup.qml</file>
+        <file>imgs/clearBox.png</file>
+        <file>basic/Basic.qml</file>
+        <file>basic/qmldir</file>
+        <file>imgs/window_restore.png</file>
     </qresource>
 </RCC>

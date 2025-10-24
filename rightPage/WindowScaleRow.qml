@@ -1,5 +1,6 @@
 import QtQuick 2.15
 import QtGraphicalEffects 1.15
+import QtQuick.Window 2.15
 
 Item{
 
@@ -26,10 +27,17 @@ Item{
             MouseArea{
                 anchors.fill: parent
                 hoverEnabled: true
-                onEntered: miniImg.layer.enabled=true
-                onExited: miniImg.layer.enabled=false
+                onEntered: {
+                    miniImg.layer.enabled=true
+                    cursorShape=Qt.PointingHandCursor
+                }
+                onExited: {
+                    miniImg.layer.enabled=false
+                    cursorShape=Qt.ArrowCursor
+                }
                 onClicked: {
-                    playerWindow.showNormal()
+                    // playerWindow.showNormal()
+                    console.log(playerWindow.visibility)
                 }
             }
         }
@@ -37,7 +45,7 @@ Item{
             id:minImg
             source: "../imgs/window_min.png"
             anchors.verticalCenter: parent.verticalCenter
-            width: miniRow.btnSize
+            width: miniRow.btnSize-2
             height: width
             layer.enabled: false
             layer.effect: ColorOverlay{
@@ -47,8 +55,14 @@ Item{
             MouseArea{
                 anchors.fill: parent
                 hoverEnabled: true
-                onEntered: minImg.layer.enabled=true
-                onExited: minImg.layer.enabled=false
+                onEntered: {
+                    minImg.layer.enabled=true
+                    cursorShape=Qt.PointingHandCursor
+                }
+                onExited: {
+                    minImg.layer.enabled=false
+                    cursorShape=Qt.ArrowCursor
+                }
                 onClicked: {
                     playerWindow.showMinimized()
                 }
@@ -56,9 +70,9 @@ Item{
         }
         Image{
             id:maxImg
-            source: "../imgs/window_max.png"
+            source: playerWindow.visibility == Window.Maximized ? "../imgs/window_restore.png" : "../imgs/window_max.png"
             anchors.verticalCenter: parent.verticalCenter
-            width: miniRow.btnSize
+            width: miniRow.btnSize-2
             height: width
             layer.enabled: false
             layer.effect: ColorOverlay{
@@ -68,10 +82,20 @@ Item{
             MouseArea{
                 anchors.fill: parent
                 hoverEnabled: true
-                onEntered: maxImg.layer.enabled=true
-                onExited: maxImg.layer.enabled=false
+                onEntered: {
+                    maxImg.layer.enabled=true
+                    cursorShape=Qt.PointingHandCursor
+                }
+                onExited: {
+                    maxImg.layer.enabled=false
+                    cursorShape=Qt.ArrowCursor
+                }
                 onClicked: {
-                    playerWindow.showMaximized()
+                    if(playerWindow.visibility==Window.Maximized){
+                        playerWindow.showNormal()
+                    }else{
+                        playerWindow.showMaximized()
+                    }
                 }
             }
         }
@@ -79,7 +103,7 @@ Item{
             id:closeImg
             source: "../imgs/window_close.png"
             anchors.verticalCenter: parent.verticalCenter
-            width: miniRow.btnSize
+            width: miniRow.btnSize-2
             height: width
             layer.enabled: false
             layer.effect: ColorOverlay{
@@ -89,8 +113,14 @@ Item{
             MouseArea{
                 anchors.fill: parent
                 hoverEnabled: true
-                onEntered: closeImg.layer.enabled=true
-                onExited: closeImg.layer.enabled=false
+                onEntered: {
+                    closeImg.layer.enabled=true
+                    cursorShape=Qt.PointingHandCursor
+                }
+                onExited: {
+                    closeImg.layer.enabled=false
+                    cursorShape=Qt.ArrowCursor
+                }
                 onClicked: {
                     Qt.quit()
                 }

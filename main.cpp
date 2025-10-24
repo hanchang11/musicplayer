@@ -8,6 +8,8 @@ int main(int argc, char *argv[])
 #endif
     QGuiApplication app(argc, argv);
 
+    qmlRegisterSingletonType(QUrl("qrc:/basic/Basic.qml"),"Basic",1,0,"Basic");
+
     QQmlApplicationEngine engine;
     const QUrl url(QStringLiteral("qrc:/MainWindow.qml"));
     QObject::connect(
