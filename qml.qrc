@@ -27,5 +27,11 @@
         <file>basic/Basic.qml</file>
         <file>basic/qmldir</file>
         <file>imgs/window_restore.png</file>
+        <file>imgs/code.png</file>
+        <file>imgs/qrcode.png</file>
+        <file>LoginPop.qml</file>
+        <file>imgs/wangyiyun.png</file>
+        <file>imgs/eye-close-fill.png</file>
+        <file>imgs/eye-fill.png</file>
     </qresource>
 </RCC>

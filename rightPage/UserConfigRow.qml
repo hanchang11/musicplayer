@@ -1,6 +1,6 @@
 import QtQuick 2.15
 import QtGraphicalEffects 1.15
-
+import "../basic"
 Item{
     Row{
         spacing: 15
@@ -48,6 +48,9 @@ Item{
                 onExited: {
                     userNameText.color="#777777"
                     cursorShape=Qt.ArrowCursor
+                }
+                onClicked: {
+                    Basic.openLoginPop()
                 }
             }
         }
