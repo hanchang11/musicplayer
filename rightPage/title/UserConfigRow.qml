@@ -1,10 +1,11 @@
 import QtQuick 2.15
 import QtGraphicalEffects 1.15
-import "../basic"
+import "../../basic"
 Item{
     Row{
         spacing: 15
         anchors.verticalCenter: parent.verticalCenter
+        //用户头像
         Rectangle{
             id:userRect
             height: 30
@@ -16,7 +17,7 @@ Item{
                 scale: 0.8
                 mipmap: true
                 anchors.fill: parent
-                source: "../imgs/user.png"
+                source: "../../imgs/user.png"
             }
             MouseArea{
                 anchors.fill: parent
@@ -29,11 +30,12 @@ Item{
                 }
             }
         }
+        //用户名
         Text{
             id:userNameText
             text: "未登录"
             font.family: "microsoft yahei"
-            font.pointSize: 9
+            font.pointSize: 11
             anchors.verticalCenter: userRect.verticalCenter
             width: 60
             height: contentHeight
@@ -54,14 +56,15 @@ Item{
                 }
             }
         }
+        //vip标识
         Item{
             id:vipLogoItem
             anchors.verticalCenter: userNameText.verticalCenter
             height: userNameText.height
-            width: 60
+            width: 70
             Rectangle{
                 width: parent.width
-                height: 12
+                height: 14
                 color: "#808080"
                 anchors.left: parent.left
                 anchors.verticalCenter: parent.verticalCenter
@@ -88,11 +91,12 @@ Item{
                 }
             }
         }
+        //用户下拉菜单
         Image{
             id:userMenuImg
-            source: "../imgs/loaddown.png"
+            source: "../../imgs/loaddown.png"
             anchors.verticalCenter: parent.verticalCenter
-            width: 20
+            width: 18
             height: width
             layer.enabled: false
             layer.effect: ColorOverlay{
@@ -115,11 +119,12 @@ Item{
                 }
             }
         }
+        //邮件
         Image{
             id:emailImg
-            source: "../imgs/email.png"
+            source: "../../imgs/email.png"
             anchors.verticalCenter: parent.verticalCenter
-            width: 28
+            width: 24
             height: width
             layer.enabled: false
             layer.effect: ColorOverlay{
@@ -142,11 +147,12 @@ Item{
                 }
             }
         }
+        //设置
         Image{
             id:configImg
-            source: "../imgs/icon_config.png"
+            source: "../../imgs/icon_config.png"
             anchors.verticalCenter: parent.verticalCenter
-            width: 28
+            width: 26
             height: width
             layer.enabled: false
             layer.effect: ColorOverlay{
@@ -165,6 +171,33 @@ Item{
                     cursorShape=Qt.ArrowCursor
                 }
                 onClicked: {
+                    pageStackView.push("qrc:/rightPage/stackPages/Settings.qml")
+                }
+            }
+        }
+        Image{
+            id:themeImg
+            source: "../../imgs/theme.png"
+            anchors.verticalCenter: parent.verticalCenter
+            width: 18
+            height: width
+            layer.enabled: false
+            layer.effect: ColorOverlay{
+                color: "white"
+                source: themeImg
+            }
+            MouseArea{
+                anchors.fill: parent
+                hoverEnabled: true
+                onEntered: {
+                    themeImg.layer.enabled=true
+                    cursorShape=Qt.PointingHandCursor
+                }
+                onExited: {
+                    themeImg.layer.enabled=false
+                    cursorShape=Qt.ArrowCursor
+                }
+                onClicked: {
 
                 }
             }
@@ -172,8 +205,8 @@ Item{
         Rectangle{
             anchors.verticalCenter: parent.verticalCenter
             width: 1
-            height: parent.height*0.8
-            color: "#777777"
+            height: parent.height*0.7
+            color: "#4a4a4a"
         }
     }
 }

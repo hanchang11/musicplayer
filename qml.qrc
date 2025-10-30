@@ -10,19 +10,19 @@
         <file>rightPage/RightPage.qml</file>
         <file>playBar/PlayBar.qml</file>
         <file>commonUI/PlayerWindow.qml</file>
-        <file>rightPage/WindowScaleRow.qml</file>
+        <file>rightPage/title/WindowScaleRow.qml</file>
         <file>imgs/user.png</file>
         <file>imgs/loaddown.png</file>
         <file>imgs/email.png</file>
         <file>imgs/icon_config.png</file>
-        <file>rightPage/UserConfigRow.qml</file>
-        <file>rightPage/SearchRow.qml</file>
+        <file>rightPage/title/UserConfigRow.qml</file>
+        <file>rightPage/title/SearchRow.qml</file>
         <file>imgs/back.png</file>
         <file>imgs/mkf.png</file>
         <file>imgs/search.png</file>
         <file>commonUI/MpSearchBox.qml</file>
         <file>imgs/delete.png</file>
-        <file>rightPage/SearchBoxPopup.qml</file>
+        <file>rightPage/title/SearchBoxPopup.qml</file>
         <file>imgs/clearBox.png</file>
         <file>basic/Basic.qml</file>
         <file>basic/qmldir</file>
@@ -33,5 +33,32 @@
         <file>imgs/wangyiyun.png</file>
         <file>imgs/eye-close-fill.png</file>
         <file>imgs/eye-fill.png</file>
+        <file>commonUI/MyCheckBox.qml</file>
+        <file>imgs/qq.png</file>
+        <file>imgs/wb.png</file>
+        <file>imgs/wx.png</file>
+        <file>imgs/wy.png</file>
+        <file>rightPage/TitleBar.qml</file>
+        <file>rightPage/stackPages/CloudMusicCherryPick.qml</file>
+        <file>rightPage/stackPages/Settings.qml</file>
+        <file>imgs/theme.png</file>
+        <file>commonUI/RadiusRectangle.qml</file>
+        <file>rightPage/stackPages/settingsItems/SettingUser.qml</file>
+        <file>commonUI/MyComboBox.qml</file>
+        <file>rightPage/stackPages/settingsItems/SettingGeneral.qml</file>
+        <file>rightPage/stackPages/settingsItems/SettingSystem.qml</file>
+        <file>commonUI/MyRadioButton.qml</file>
+        <file>rightPage/stackPages/settingsItems/SettingPlay.qml</file>
+        <file>commonUI/MyButton.qml</file>
+        <file>rightPage/stackPages/settingsItems/SettingMsg.qml</file>
+        <file>rightPage/stackPages/settingsItems/SettingHotKey.qml</file>
+        <file>rightPage/stackPages/settingsItems/SettingTool.qml</file>
+        <file>rightPage/stackPages/settingsItems/SettingAbout.qml</file>
+        <file>commonUI/MyColorButton.qml</file>
+        <file>imgs/android.png</file>
+        <file>imgs/ios.png</file>
+        <file>imgs/windows.png</file>
+        <file>rightPage/stackPages/settingsItems/SettingDownload.qml</file>
+        <file>rightPage/stackPages/settingsItems/SettingSongWord.qml</file>
     </qresource>
 </RCC>

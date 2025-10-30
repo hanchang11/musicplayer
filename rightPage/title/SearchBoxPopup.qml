@@ -28,7 +28,7 @@ Popup{
             }
             Image{
                 id:deleteHistoryImg
-                source: "../imgs/delete.png"
+                source: "../../imgs/delete.png"
                 anchors.verticalCenter: searchHistoryText.verticalCenter
                 anchors.right: parent.right
                 height: 30
@@ -68,7 +68,7 @@ Popup{
             ListElement{songName:"最佳损友"}
             ListElement{songName:""}
         }
-
+        //搜索历史
         Flow{
             id:historyFlow
             anchors.top: historyTitleItem.bottom
@@ -130,6 +130,7 @@ Popup{
                 }
             }
         }
+        //热搜榜单
         Item{
             anchors.left: historyTitleItem.left
             anchors.right: historyTitleItem.right

@@ -8,14 +8,14 @@ Item{
         id:miniRow
         anchors.verticalCenter: parent.verticalCenter
         anchors.right: parent.right
-        anchors.rightMargin: 0.01*playerWindow.width
+        anchors.rightMargin: 0.02*playerWindow.width
         spacing: 15
 
-        property int btnSize: 20
-
+        property int btnSize: 18
+        //mini窗口
         Image{
             id:miniImg
-            source: "../imgs/window_mini.png"
+            source: "../../imgs/window_mini.png"
             anchors.verticalCenter: parent.verticalCenter
             width: miniRow.btnSize
             height: width
@@ -41,9 +41,10 @@ Item{
                 }
             }
         }
+        //最小化
         Image{
             id:minImg
-            source: "../imgs/window_min.png"
+            source: "../../imgs/window_min.png"
             anchors.verticalCenter: parent.verticalCenter
             width: miniRow.btnSize-2
             height: width
@@ -68,9 +69,10 @@ Item{
                 }
             }
         }
+        //最大化
         Image{
             id:maxImg
-            source: playerWindow.visibility == Window.Maximized ? "../imgs/window_restore.png" : "../imgs/window_max.png"
+            source: playerWindow.visibility == Window.Maximized ? "../../imgs/window_restore.png" : "../../imgs/window_max.png"
             anchors.verticalCenter: parent.verticalCenter
             width: miniRow.btnSize-2
             height: width
@@ -99,9 +101,10 @@ Item{
                 }
             }
         }
+        //关闭
         Image{
             id:closeImg
-            source: "../imgs/window_close.png"
+            source: "../../imgs/window_close.png"
             anchors.verticalCenter: parent.verticalCenter
             width: miniRow.btnSize-2
             height: width

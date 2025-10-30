@@ -3,7 +3,7 @@ import QtQuick.Controls 2.15
 import QtGraphicalEffects 1.15
 import QtQuick.Layouts 1.15
 import "./basic"
-
+import "./commonUI"
 Popup{
     id:root
     clip:true
@@ -19,6 +19,7 @@ Popup{
         color: "#1b1b23"
         border.width: 1
         border.color: "#75777f"
+        //关闭
         Image {
             id:closeLoginPopImg
             source: "./imgs/window_close.png"
@@ -44,13 +45,14 @@ Popup{
                     cursorShape=Qt.ArrowCursor
                 }
                 onClicked: {
-                    loginPop.close()
+                    root.close()
                 }
             }
         }
         StackLayout{
             id:popStack
             anchors.fill: parent
+            //扫码登录页
             Item{
                 Text{
                     id:scanText
@@ -220,6 +222,7 @@ Popup{
                     }
                 }
             }
+            //其他登录页
             Item{
                 Image{
                     id:qrcodelefttop
@@ -559,6 +562,276 @@ Popup{
                                             seePwdImg.see=!seePwdImg.see
                                         }
                                     }
+                                }
+                            }
+                        }
+                    }
+                    Item{
+                        id:loginItems
+                        height: 30
+                        anchors.left: passwordField.left
+                        anchors.right: passwordField.right
+                        MyCheckBox{
+                            id:checkBox
+                            anchors.left: parent.left
+                            anchors.verticalCenter: parent.verticalCenter
+                        }
+                        Text{
+                            id:checkCodeText
+                            anchors.right: parent.right
+                            anchors.verticalCenter: parent.verticalCenter
+                            text: "验证码登录"
+                            font.pixelSize: 16
+                            font.family: "microsoft yahei"
+                            color: "gray"
+                            height: contentHeight
+                            width: contentWidth
+                            layer.effect: ColorOverlay{
+                                source: checkCodeText
+                                color: "white"
+                            }
+                            MouseArea{
+                                anchors.fill: parent
+                                hoverEnabled: true
+                                onEntered: {
+                                    checkCodeText.layer.enabled=true
+                                    cursorShape=Qt.PointingHandCursor
+                                }
+                                onExited: {
+                                    checkCodeText.layer.enabled=false
+                                    cursorShape=Qt.ArrowCursor
+                                }
+                                onClicked: {
+                                    passwordField.visible=!passwordField.visible
+                                    lineText.visible=passwordField.visible
+                                    forgetPwdText.visible=passwordField.visible
+                                    if(passwordField.visible){
+                                        checkCodeText.text="验证码登录"
+                                    }else{
+                                        checkCodeText.text="密码登录"
+                                    }
+                                }
+                            }
+                        }
+                        Text{
+                            id:lineText
+                            anchors.right: checkCodeText.left
+                            anchors.verticalCenter: parent.verticalCenter
+                            text: " | "
+                            font.pixelSize: 18
+                            font.family: "microsoft yahei"
+                            color: "gray"
+                            height: contentHeight
+                            width: contentWidth
+                        }
+                        Text{
+                            id:forgetPwdText
+                            anchors.right: lineText.left
+                            anchors.verticalCenter: parent.verticalCenter
+                            text: "忘记密码"
+                            font.pixelSize: 16
+                            font.family: "microsoft yahei"
+                            color: "gray"
+                            height: contentHeight
+                            width: contentWidth
+                            layer.effect: ColorOverlay{
+                                source: forgetPwdText
+                                color: "white"
+                            }
+                            MouseArea{
+                                anchors.fill: parent
+                                hoverEnabled: true
+                                onEntered: {
+                                    forgetPwdText.layer.enabled=true
+                                    cursorShape=Qt.PointingHandCursor
+                                }
+                                onExited: {
+                                    forgetPwdText.layer.enabled=false
+                                    cursorShape=Qt.ArrowCursor
+                                }
+                                onClicked: {
+
+                                }
+                            }
+                        }
+                    }
+                    Rectangle{
+                        id:loginBtn
+                        height: 50
+                        width: phoneNumberField.width
+                        anchors.horizontalCenter: parent.horizontalCenter
+                        radius: height/2
+                        gradient: Gradient{
+                            orientation: Gradient.Horizontal
+                            GradientStop{color:"#e93b63";position: 0}
+                            GradientStop{color:"#e84f50";position: 1}
+                        }
+                        Text{
+                            text:"登录"
+                            font.family: "microsoft yahei"
+                            font.pixelSize: 20
+                            anchors.centerIn: parent
+                            width: contentWidth
+                            height: contentHeight
+                            color: "white"
+                        }
+                        MouseArea{
+                            anchors.fill: parent
+                            hoverEnabled: true
+                            onEntered: {
+                                loginBtn.opacity=0.9
+                                cursorShape=Qt.PointingHandCursor
+                            }
+                            onExited: {
+                                loginBtn.opacity=1
+                                cursorShape=Qt.ArrowCursor
+                            }
+                            onClicked: {}
+                        }
+                    }
+                }
+                Item{
+                    anchors.bottom: allowItem.top
+                    anchors.horizontalCenter: parent.horizontalCenter
+                    height: 40
+                    anchors.bottomMargin: 30
+                    width: height*4+20*3
+                    RowLayout{
+                        anchors.fill: parent
+                        spacing: 20
+                        Repeater{
+                            model:[
+                                "qrc:/imgs/wx.png",
+                                "qrc:/imgs/qq.png",
+                                "qrc:/imgs/wb.png",
+                                "qrc:/imgs/wy.png"
+                            ]
+                            Image{
+                                id:img
+                                Layout.fillHeight: true
+                                Layout.preferredWidth: height
+                                source: modelData
+                                mipmap: true
+                                layer.effect: ColorOverlay{
+                                    source: img
+                                    color: {
+                                        switch(index){
+                                        case 0:return "limegreen";
+                                        case 1:return "deepskyblue";
+                                        case 2:return "red";
+                                        case 3:return "tomato";
+                                        }
+                                    }
+                                }
+                                MouseArea{
+                                    anchors.fill: parent
+                                    hoverEnabled: true
+                                    onEntered: {
+                                        img.layer.enabled=true
+                                        cursorShape=Qt.PointingHandCursor
+                                    }
+                                    onExited: {
+                                        img.layer.enabled=false
+                                        cursorShape=Qt.ArrowCursor
+                                    }
+                                }
+                            }
+                        }
+                    }
+                }
+                Item{
+                    id:allowItem
+                    anchors.bottom: parent.bottom
+                    anchors.bottomMargin: 50
+                    anchors.left: parent.left
+                    anchors.leftMargin: 50
+                    anchors.right: parent.right
+                    MyCheckBox{
+                        id:allowBox
+                        name: "同意"
+                        anchors.verticalCenter: parent.verticalCenter
+                        anchors.left: parent.left
+                        isRadius: true
+                        width: 60
+                    }
+                    Row{
+                        anchors.verticalCenter: parent.verticalCenter
+                        anchors.left: allowBox.right
+                        Text{
+                            id:txt1
+                            text: "《服务条款》"
+                            font.family: "microsoft yahei"
+                            font.pixelSize: 14
+                            anchors.verticalCenter: parent.verticalCenter
+                            width: contentWidth
+                            height: contentHeight
+                            color: "#3978DD"
+                            layer.effect: ColorOverlay{
+                                source: txt1
+                                color: "#76A9FC"
+                            }
+                            MouseArea{
+                                anchors.fill: parent
+                                hoverEnabled: true
+                                onEntered: {
+                                    txt1.layer.enabled=true
+                                    cursorShape=Qt.PointingHandCursor
+                                }
+                                onExited: {
+                                    txt1.layer.enabled=false
+                                    cursorShape=Qt.ArrowCursor
+                                }
+                            }
+                        }
+                        Text{
+                            id:txt2
+                            text: "《隐私政策》"
+                            font.family: "microsoft yahei"
+                            font.pixelSize: 14
+                            width: contentWidth
+                            height: contentHeight
+                            anchors.verticalCenter: parent.verticalCenter
+                            color: "#3978DD"
+                            layer.effect: ColorOverlay{
+                                source: txt2
+                                color: "#76A9FC"
+                            }
+                            MouseArea{
+                                anchors.fill: parent
+                                hoverEnabled: true
+                                onEntered: {
+                                    txt2.layer.enabled=true
+                                    cursorShape=Qt.PointingHandCursor
+                                }
+                                onExited: {
+                                    txt2.layer.enabled=false
+                                    cursorShape=Qt.ArrowCursor
+                                }
+                            }
+                        }
+                        Text{
+                            id:txt3
+                            text: "《儿童隐私政策》"
+                            font.family: "microsoft yahei"
+                            font.pixelSize: 14
+                            width: contentWidth
+                            height: contentHeight
+                            anchors.verticalCenter: parent.verticalCenter
+                            color: "#3978DD"
+                            layer.effect: ColorOverlay{
+                                source: txt3
+                                color: "#76A9FC"
+                            }
+                            MouseArea{
+                                anchors.fill: parent
+                                hoverEnabled: true
+                                onEntered: {
+                                    txt3.layer.enabled=true
+                                    cursorShape=Qt.PointingHandCursor
+                                }
+                                onExited: {
+                                    txt3.layer.enabled=false
+                                    cursorShape=Qt.ArrowCursor
                                 }
                             }
                         }

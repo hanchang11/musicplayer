@@ -1,35 +1,30 @@
 import QtQuick 2.15
 import QtQuick.Controls 2.15
 import QtGraphicalEffects 1.15
+import "../commonUI"
 
-Rectangle{
+RadiusRectangle{
     id:rightRect
     color: "#13131a"
-
+    cornersRadius: [0,10,0,0]
     function clearSearchFocus(){
         searchRow.clearSearchBoxFocus()
     }
 
-    SearchRow{
-        id:searchRow
+    TitleBar{
+        id:titleBar
         anchors.left: parent.left
-        anchors.leftMargin: 50
-        anchors.top: parent.top
-        height: 60
-        width: 300
-    }
-    UserConfigRow{
-        id:userConfigRow
-        anchors.right: windowScaleRow.left
-        anchors.top: parent.top
-        height: 60
-        width: 190
-    }
-    WindowScaleRow{
-        id:windowScaleRow
-        width: 290
         anchors.right: parent.right
         anchors.top: parent.top
-        height: 60
+        height: 80
+    }
+    StackView{
+        id:pageStackView
+        anchors.left: parent.left
+        anchors.right: parent.right
+        anchors.bottom: parent.bottom
+        anchors.top: titleBar.bottom
+        clip: true
+        initialItem: "qrc:/rightPage/stackPages/CloudMusicCherryPick.qml"
     }
 }

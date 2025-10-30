@@ -10,8 +10,8 @@ import "./basic"
 
 PlayerWindow {
     id:playerWindow
-    width: 1200
-    height: 800
+    width: 1320
+    height: 940
     Connections{
         target:Basic
         function onOpenLoginPop(){
