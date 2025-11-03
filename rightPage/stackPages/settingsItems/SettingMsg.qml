@@ -44,14 +44,14 @@ Item {
                 color:"white"
             }
             MyRadioButton{
-                height: 24
+                height: 20
                 width: 120
                 text: "所有人"
                 checked: true
                 textSize: 18
             }
             MyRadioButton{
-                height: 24
+                height: 20
                 width: 160
                 text: "我关注的人"
                 textSize: 18
@@ -72,20 +72,20 @@ Item {
                 color:"white"
             }
             MyRadioButton{
-                height: 24
+                height: 20
                 width: 160
                 text: "所有人可见"
                 textSize: 18
                 checked: true
             }
             MyRadioButton{
-                height: 24
+                height: 20
                 width: 200
                 text: "我关注的人可见"
                 textSize: 18
             }
             MyRadioButton{
-                height: 24
+                height: 20
                 width: 160
                 text: "仅自己可见"
                 textSize: 18
@@ -106,14 +106,14 @@ Item {
                 color:"white"
             }
             MyRadioButton{
-                height: 24
+                height: 20
                 width: 100
                 text: "开启"
                 checked: true
                 textSize: 18
             }
             MyRadioButton{
-                height: 24
+                height: 20
                 width: 200
                 text: "关闭 (关闭后，即不会使用你的个性信息提供个性化服务)"
                 textSize: 18

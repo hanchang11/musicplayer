@@ -1,6 +1,7 @@
 import QtQuick 2.15
 import QtQuick.Controls 2.15
 import QtGraphicalEffects 1.15
+import "../../basic"
 
 Popup{
     id:root
@@ -198,7 +199,7 @@ Popup{
                         font.bold: true
                         font.family: "microsoft yahei"
                         font.pointSize: 10
-                        color: index < 3 ? "red" : "#ddd"
+                        color: index < 3 ? Basic.red : "#ddd"
                         anchors.verticalCenter: parent.verticalCenter
                         horizontalAlignment: Text.AlignHCenter
                         height: contentHeight

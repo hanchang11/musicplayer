@@ -106,7 +106,7 @@ Item {
             }
             MyRadioButton{
                 anchors.verticalCenter: parent.verticalCenter
-                height: 24
+                height: 20
                 width: 170
                 text: "最小化到系统托盘"
                 spacing: 10
@@ -114,9 +114,9 @@ Item {
             }
             MyRadioButton{
                 anchors.verticalCenter: parent.verticalCenter
-                height: 24
+                height: 20
                 width: 170
-                text: "退出云音乐"
+                text: "退出某易云音乐"
                 spacing: 10
             }
         }

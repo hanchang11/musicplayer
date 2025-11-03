@@ -44,20 +44,20 @@ Item {
                 color:"white"
             }
             MyRadioButton{
-                height: 24
+                height: 20
                 width: 120
                 text: "不使用代理"
                 checked: true
                 textSize: 18
             }
             MyRadioButton{
-                height: 24
+                height: 20
                 width: 160
                 text: "使用IE代理设置"
                 textSize: 18
             }
             MyRadioButton{
-                height: 24
+                height: 20
                 width: 120
                 text: "自定义代理"
                 textSize: 18

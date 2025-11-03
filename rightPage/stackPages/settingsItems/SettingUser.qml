@@ -20,7 +20,7 @@ Item{
         anchors.left: parent.left
         anchors.leftMargin: 150
         anchors.verticalCenter: userText.verticalCenter
-        text: "登录云音乐，手机电脑多端同步，320k高音质无限下载"
+        text: "登录某易云音乐，手机电脑多端同步，320k高音质无限下载"
         font.pointSize: 11
         font.family: "微软雅黑"
         color: "white"

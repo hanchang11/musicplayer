@@ -50,7 +50,7 @@ Item{
         Repeater{
             model:[
                 "开机自动运行",
-                "将云音乐设为默认播放器",
+                "将某易云音乐设为默认播放器",
                 "开启GPU加速<font color='gray'>(若软件黑屏，请关闭GPU加速尝试解决)</font>",
                 "禁用动画效果<font color='gray'>(减少部分资源占用)</font>",
                 "禁用系统缩放比例<font color='gray'>(减少部分资源占用)</font>"

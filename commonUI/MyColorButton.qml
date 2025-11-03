@@ -23,7 +23,7 @@ Rectangle{
             anchors.left: parent.left
             anchors.verticalCenter: parent.verticalCenter
             source: loginBtn.imgUrl
-            width: source=="" ? 0 : loginBtn.height*0.7
+            width: source=="" ? 0 : label.height
             height: width
         }
         Text{

@@ -161,14 +161,14 @@ Item {
             }
             MyRadioButton{
                 anchors.verticalCenter: parent.verticalCenter
-                height: 24
+                height: 20
                 width: 210
                 text: "开启 (可能影响声音效果)"
                 checked: true
             }
             MyRadioButton{
                 anchors.verticalCenter: parent.verticalCenter
-                height: 24
+                height: 20
                 width: 70
                 text: "关闭"
             }
@@ -237,14 +237,14 @@ Item {
                 color: "white"
             }
             MyRadioButton{
-                height: 24
+                height: 20
                 width: 400
                 text: "双击播放单曲时，用当前单曲所在的播放列表替换播放列表"
                 checked: true
                 textSize: 14
             }
             MyRadioButton{
-                height: 24
+                height: 20
                 width: 400
                 text: "双击播放单曲时，仅把当前单曲加入到播放列表"
                 textSize: 14

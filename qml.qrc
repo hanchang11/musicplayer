@@ -60,5 +60,32 @@
         <file>imgs/windows.png</file>
         <file>rightPage/stackPages/settingsItems/SettingDownload.qml</file>
         <file>rightPage/stackPages/settingsItems/SettingSongWord.qml</file>
+        <file>commonUI/MyTextField.qml</file>
+        <file>ColorPop.qml</file>
+        <file>imgs/wangyiyun-copy.png</file>
+        <file>imgs/wangyiyun-copy2.png</file>
+        <file>imgs/boke.png</file>
+        <file>imgs/guanzhu.png</file>
+        <file>imgs/jingxuan.png</file>
+        <file>imgs/xiazaiguanli.png</file>
+        <file>imgs/xihuan.png</file>
+        <file>imgs/zuijin.png</file>
+        <file>imgs/shangyishou.png</file>
+        <file>imgs/suiji.png</file>
+        <file>imgs/xiayishou.png</file>
+        <file>imgs/xihuan-line.png</file>
+        <file>imgs/24gf-pause2.png</file>
+        <file>imgs/24gf-play.png</file>
+        <file>imgs/geci.png</file>
+        <file>imgs/list.png</file>
+        <file>imgs/yinliang.png</file>
+        <file>imgs/yinxiao.png</file>
+        <file>imgs/yinzhi.png</file>
+        <file>imgs/yiqi.png</file>
+        <file>imgs/cry.jpg</file>
+        <file>imgs/add.png</file>
+        <file>imgs/download.png</file>
+        <file>imgs/pinlun.png</file>
+        <file>imgs/share.png</file>
     </qresource>
 </RCC>

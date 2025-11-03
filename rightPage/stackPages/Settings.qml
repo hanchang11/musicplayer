@@ -3,6 +3,7 @@ import QtGraphicalEffects 1.15
 import QtQuick.Controls 2.15
 import "./settingsItems"
 import "../../commonUI"
+import "../../basic"
 
 Item {
     Item{
@@ -29,12 +30,12 @@ Item {
             anchors.top: titleText.bottom
             anchors.topMargin: 25
             height: 25
-            spacing: 20
+            spacing: 25
             property int currentIndex: 0
-            property var menuItemPos: [0,150,580,860,1750,2210,0]
+            property var menuItemPos: [0,150,580,860,1750,2210,2970,3750,4630,4820]
             Repeater{
                 anchors.fill: parent
-                model:["账号","常规","系统","播放","消息与隐私","快捷键","音质与下载","桌面歌词","工具","关于云音乐"]
+                model:["账号","常规","系统","播放","消息与隐私","快捷键","音质与下载","桌面歌词","工具","关于某易云音乐"]
                 delegate:Text{
                     id:menuItemText
                     font.pointSize: 12
@@ -54,7 +55,7 @@ Item {
                         anchors.topMargin: 3
                         height: 3
                         width: parent.width*0.9
-                        color: "red"
+                        color: Basic.red
                         visible: menuFlow.currentIndex==index
                     }
                     MouseArea{
@@ -96,7 +97,7 @@ Item {
             anchors.bottom: parent.bottom
             anchors.right: parent.right
             anchors.top: line.bottom
-            contentHeight: 4800
+            contentHeight: 5120
             clip: true
             ScrollBar.vertical: ScrollBar{
                 id:flickableBar
@@ -120,8 +121,16 @@ Item {
                         menuFlow.currentIndex=3
                     }else if(position>=1750/flickable.contentHeight && position<2210/flickable.contentHeight){
                         menuFlow.currentIndex=4
-                    }else if(position>=2210/flickable.contentHeight){
+                    }else if(position>=2210/flickable.contentHeight && position<2970/flickable.contentHeight){
                         menuFlow.currentIndex=5
+                    }else if(position>=2970/flickable.contentHeight && position<3750/flickable.contentHeight){
+                        menuFlow.currentIndex=6
+                    }else if(position>=3750/flickable.contentHeight && position<4630/flickable.contentHeight){
+                        menuFlow.currentIndex=7
+                    }else if(position>=4630/flickable.contentHeight && position<4820/flickable.contentHeight){
+                        menuFlow.currentIndex=8
+                    }else if(position>=4820/flickable.contentHeight){
+                        menuFlow.currentIndex=9
                     }
                 }
             }
@@ -158,31 +167,31 @@ Item {
                     anchors.right: parent.right
                     height: 430
                 }
-                SettingHotKey{ //2210-
+                SettingHotKey{ //2210-2970
                     id:settingHotKey
                     anchors.left: parent.left
                     anchors.right: parent.right
-                    height: 600
+                    height: 730
                 }
-                SettingDownload{ //
+                SettingDownload{ //2970-3750
                     id:settingDownload
                     anchors.left: parent.left
                     anchors.right: parent.right
-                    height: 600
+                    height: 750
                 }
-                SettingSongWord{ //
+                SettingSongWord{ //3750-4630
                     id:settingSongWord
                     anchors.left: parent.left
                     anchors.right: parent.right
-                    height: 600
+                    height: 850
                 }
-                SettingTool{ //
+                SettingTool{ //4630-4820
                     id:settingTool
                     anchors.left: parent.left
                     anchors.right: parent.right
                     height: 160
                 }
-                SettingAbout{ //
+                SettingAbout{ //4820-5120
                     id:settingAbout
                     anchors.left: parent.left
                     anchors.right: parent.right

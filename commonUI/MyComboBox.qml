@@ -9,7 +9,7 @@ ComboBox{
         id:fontPop
         y:parent.height+5
         width: parent.width
-        height: 200
+        height: fontList.count*40>200 ? 200:(fontList.count*40+(fontList.count-1)*10)
         background:Rectangle{
             anchors.fill: parent
             radius: 10

@@ -1,5 +1,6 @@
 import QtQuick 2.15
 import QtQuick.Controls 2.15
+import "../basic"
 
 RadioButton{
     id:radioButton
@@ -15,14 +16,14 @@ RadioButton{
         anchors.verticalCenter: radioButton.verticalCenter
         radius: width/2
         border.width: 2
-        border.color: radioButton.checked ? "red":"gray"
+        border.color: radioButton.checked ? Basic.red:"gray"
         color: "#00000000"
         Rectangle{
             anchors.centerIn: parent
             width: parent.width/2
             height: width
             radius: width/2
-            color: "red"
+            color: Basic.red
             visible: radioButton.checked
         }
         MouseArea{

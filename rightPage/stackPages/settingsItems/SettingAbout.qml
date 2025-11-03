@@ -17,7 +17,7 @@ Item {
         anchors.left: parent.left
         anchors.top: parent.top
         anchors.topMargin: 30
-        text: "关于云音乐"
+        text: "关于某易云音乐"
         font.pointSize: 12
         font.family: "microsoft yahei"
         font.bold: true
@@ -66,14 +66,14 @@ Item {
             Layout.preferredHeight: 30
             spacing: 40
             MyRadioButton{
-                height: 24
+                height: 20
                 width: 120
                 text: "自动更新"
                 checked: true
                 textSize: 15
             }
             MyRadioButton{
-                height: 24
+                height: 20
                 width: 240
                 text: "有新版本时提醒我"
                 textSize: 15
@@ -141,7 +141,7 @@ Item {
                 font.pointSize: 9
                 font.underline: true
                 font.family: "微软雅黑"
-                text: "《云音乐官网》"
+                text: "《某易云音乐官网》"
                 color: "gray"
                 MouseArea{
                     anchors.fill: parent
@@ -161,7 +161,7 @@ Item {
                 font.pointSize: 9
                 font.underline: true
                 font.family: "微软雅黑"
-                text: "《云音乐社区管理细则》"
+                text: "《某易云音乐社区管理细则》"
                 color: "gray"
                 MouseArea{
                     anchors.fill: parent

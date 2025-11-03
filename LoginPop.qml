@@ -94,15 +94,15 @@ Popup{
                         height: contentHeight
                         text: showTip
                         font.family: "microsoft yahei"
-                        font.pointSize: 12
+                        font.pointSize: 10
                         color: "lightgray"
                         textFormat: Text.RichText
                         visible: !showAnimation.running && !hiddenAnimation.running
                         wrapMode: Text.WrapAnywhere
                         horizontalAlignment: Text.AlignHCenter
 
-                        property string showTip: "使用 <font color='white'><b>云音乐APP</b></font> 扫码登录"
-                        property string hiddenTip: "使用 <font color='deepskyblue'>云音乐APP</font> 扫码登录"
+                        property string showTip: "使用 <font color='white'><b>某易云音乐APP</b></font> 扫码登录"
+                        property string hiddenTip: "使用 <font color='deepskyblue'>某易云音乐APP</font> 扫码登录"
                     }
                 }
                 MouseArea{
@@ -279,7 +279,7 @@ Popup{
                             anchors.centerIn: parent
                             width: 40
                             height: width
-                            source: "./imgs/wangyiyun.png"
+                            source: "./imgs/wangyiyun-copy.png"
                         }
                     }
                     Text{
@@ -287,7 +287,7 @@ Popup{
                         font.pointSize: 16
                         font.family: "microsoft yahei"
                         font.bold: true
-                        text: "云音乐"
+                        text: "某易云音乐"
                         color: "white"
                     }
                 }

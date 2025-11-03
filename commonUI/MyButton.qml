@@ -10,12 +10,14 @@ Rectangle{
     color: "transparent"
     property int textSize: 18
     property string name: "name"
+    property color bgColor: "white"
+    property color textColor: "white"
     signal clicked()
     Rectangle{
         anchors.fill: parent
         radius: parent.radius
         anchors.margins: parent.border.width
-        color: "white"
+        color: btn.bgColor
         opacity: 0.1
         visible: mouseArea.containsMouse
     }
@@ -26,7 +28,7 @@ Rectangle{
         height: contentHeight
         width: contentWidth
         text: btn.name
-        color: "white"
+        color: btn.textColor
     }
     MouseArea{
         id:mouseArea

@@ -17,6 +17,10 @@ PlayerWindow {
         function onOpenLoginPop(){
             loginPop.open()
         }
+        function onOpenColorSelectPop(type){
+            colorPop.type=type
+            colorPop.open()
+        }
     }
 
     LeftPage{
@@ -44,6 +48,10 @@ PlayerWindow {
         id:loginPop
         width: 440
         height: 540
+        anchors.centerIn: parent
+    }
+    ColorPop{
+        id:colorPop
         anchors.centerIn: parent
     }
 }
