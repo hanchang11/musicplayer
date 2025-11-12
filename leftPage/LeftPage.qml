@@ -1,6 +1,7 @@
 import QtQuick 2.15
 import QtGraphicalEffects 1.15
 import "../commonUI"
+import "../basic"
 
 RadiusRectangle{
     id:leftRect
@@ -160,6 +161,15 @@ RadiusRectangle{
                         }
                         onClicked: {
                             leftColumn.currentIndex=index
+                            switch(index){
+                            case 0:Basic.pushItemToStack("qrc:/rightPage/stackPages/CloudMusicCherryPick.qml")
+                                break;
+                            case 1:Basic.pushItemToStack("qrc:/rightPage/stackPages/CloudMusicStudio.qml")
+                                break;
+                            case 2:Basic.pushItemToStack("qrc:/rightPage/stackPages/CloudMusicFavorite.qml")
+                                break;
+                            default:break;
+                            }
                         }
                     }
                 }

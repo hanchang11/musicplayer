@@ -50,6 +50,7 @@ Item {
                 anchors.fill: parent
                 anchors.margins: 7
                 source: "../../imgs/back.png"
+                // enabled: Basic.backStack.length>0
                 MouseArea{
                     anchors.fill: parent
                     hoverEnabled: true
@@ -62,7 +63,8 @@ Item {
                         cursorShape=Qt.ArrowCursor
                     }
                     onClicked: {
-
+                        console.log("depth:",Basic.backStack.length)
+                        Basic.backStack.pop()()
                     }
                 }
             }

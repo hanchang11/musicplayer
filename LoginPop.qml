@@ -326,13 +326,13 @@ Popup{
                                 width: 20
                                 height: width
                                 visible: phoneNumberField.text!=""
+                                layer.effect: ColorOverlay{
+                                    source: clearPhoneNumberImg
+                                    color: "white"
+                                }
                                 MouseArea{
                                     anchors.fill: parent
                                     hoverEnabled: true
-                                    layer.effect: ColorOverlay{
-                                        source: clearPhoneNumberImg
-                                        color: "white"
-                                    }
                                     onEntered: {
                                         clearPhoneNumberImg.layer.enabled=true
                                         cursorShape=Qt.PointingHandCursor
@@ -516,13 +516,13 @@ Popup{
                                     width: 20
                                     height: width
                                     visible: passwordField.text!=""
+                                    layer.effect: ColorOverlay{
+                                        source: clearPwdImg
+                                        color: "white"
+                                    }
                                     MouseArea{
                                         anchors.fill: parent
                                         hoverEnabled: true
-                                        layer.effect: ColorOverlay{
-                                            source: clearPwdImg
-                                            color: "white"
-                                        }
                                         onEntered: {
                                             clearPwdImg.layer.enabled=true
                                             cursorShape=Qt.PointingHandCursor
@@ -543,13 +543,13 @@ Popup{
                                     width: 24
                                     height: width
                                     property bool see: false
+                                    layer.effect: ColorOverlay{
+                                        source: seePwdImg
+                                        color: "white"
+                                    }
                                     MouseArea{
                                         anchors.fill: parent
                                         hoverEnabled: true
-                                        layer.effect: ColorOverlay{
-                                            source: seePwdImg
-                                            color: "white"
-                                        }
                                         onEntered: {
                                             seePwdImg.layer.enabled=true
                                             cursorShape=Qt.PointingHandCursor

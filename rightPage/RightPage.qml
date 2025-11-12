@@ -2,6 +2,7 @@ import QtQuick 2.15
 import QtQuick.Controls 2.15
 import QtGraphicalEffects 1.15
 import "../commonUI"
+import "../basic"
 
 RadiusRectangle{
     id:rightRect
@@ -9,6 +10,20 @@ RadiusRectangle{
     cornersRadius: [0,10,0,0]
     function clearSearchFocus(){
         searchRow.clearSearchBoxFocus()
+    }
+    Connections{
+        target: Basic
+        function onPushItemToStack(path){
+            pageStackView.push(path)
+            Basic.backStack.push(()=>{pageStackView.pop()})
+        }
+
+        // function onPushStack(){
+        //     pageStackView.push(Basic.backStack[Basic.backStack.length-1])
+        // }
+        // function onPopStack(){
+        //     pageStackView.pop()
+        // }
     }
 
     TitleBar{

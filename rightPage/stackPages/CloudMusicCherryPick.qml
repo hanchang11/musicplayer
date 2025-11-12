@@ -1,16 +1,18 @@
 import QtQuick 2.15
 import QtGraphicalEffects 1.15
+import QtQuick.Controls 2.15
 import "../../basic"
 
 Item {
     id:root
     Item{
         anchors.fill: parent
-        anchors.leftMargin: 50
+        // anchors.leftMargin: 50
         anchors.topMargin: 20
         Flow{
             id:menuFlow
             anchors.left: parent.left
+            anchors.leftMargin: 50
             anchors.top: parent.top
             height: 25
             spacing: 20
@@ -59,6 +61,15 @@ Item {
                     }
                 }
             }
+        }
+        StackView{
+            anchors.left: parent.left
+            anchors.right: parent.right
+            anchors.top: menuFlow.bottom
+            anchors.topMargin: 30
+            anchors.bottom: parent.bottom
+            clip: true
+            initialItem: "qrc:/rightPage/stackPages/cloudMusicCherryPick/CherryPick.qml"
         }
     }
 }

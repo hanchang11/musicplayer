@@ -172,6 +172,7 @@ Item{
                 }
                 onClicked: {
                     pageStackView.push("qrc:/rightPage/stackPages/Settings.qml")
+                    Basic.backStack.push(()=>{pageStackView.pop()})
                 }
             }
         }

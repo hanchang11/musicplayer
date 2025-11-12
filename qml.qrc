@@ -87,5 +87,11 @@
         <file>imgs/download.png</file>
         <file>imgs/pinlun.png</file>
         <file>imgs/share.png</file>
+        <file>rightPage/stackPages/cloudMusicCherryPick/CherryPick.qml</file>
+        <file>imgs/left.png</file>
+        <file>imgs/right.png</file>
+        <file>commonUI/CarouselItem.qml</file>
+        <file>rightPage/stackPages/CloudMusicStudio.qml</file>
+        <file>rightPage/stackPages/CloudMusicFavorite.qml</file>
     </qresource>
 </RCC>
